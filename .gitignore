@@ -1,0 +1,9 @@
+# PyInstaller build output
+build/
+dist/
+demucs-split.spec
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/

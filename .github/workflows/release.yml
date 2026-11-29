@@ -21,7 +21,7 @@ jobs:
         run: brew install ffmpeg
 
       - name: Install dependencies
-        run: pip install demucs pyinstaller torchcodec
+        run: pip install demucs pyinstaller torchcodec numpy
 
       - name: Build
         run: |
@@ -126,7 +126,7 @@ jobs:
           Add-Content -Path $env:GITHUB_PATH -Value $bin
 
       - name: Install dependencies
-        run: pip install demucs pyinstaller torchcodec
+        run: pip install demucs pyinstaller torchcodec numpy
 
       - name: Build
         shell: pwsh
